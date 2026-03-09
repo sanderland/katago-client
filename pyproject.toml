@@ -1,0 +1,28 @@
+[project]
+name = "katago-client"
+version = "0.1.0"
+description = "Python client for KataGo's JSON analysis engine"
+authors = [{ name = "Sander Land" }]
+requires-python = ">=3.9"
+readme = "README.md"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "black>=24.8.0,<25",
+    "pytest>=8.0,<9",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.black]
+line-length = 120
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
